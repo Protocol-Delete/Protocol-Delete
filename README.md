@@ -2,10 +2,10 @@
 
 I am Protocol_Delete
 
-I'm currently working on [shit] project
-I'm currently learning C++/Java/ArduinoC
-I'm looking to collaborate on Minecraft Mod
-I'm looking for help with Java and Forge API
+I'm currently working on [shit] project  
+I'm currently learning C++/Java/ArduinoC  
+I'm looking to collaborate on Minecraft Mod  
+I'm looking for help with Java and Forge API  
 
 Pronouns: He/Him
 Fun fact: I am furry and have long(not writed) story line
